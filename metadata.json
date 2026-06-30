@@ -1,0 +1,6 @@
+{
+  "name": "Wallet and Budget Tracker",
+  "description": "একটি আধুনিক ওয়ালেট ও বাজেট ট্র্যাকার যা আপনার দৈনিক খরচ ট্র্যাক করতে এবং মাসিক বাজেট ও রিপোর্ট দেখতে সাহায্য করে।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

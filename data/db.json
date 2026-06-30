@@ -1,0 +1,118 @@
+{
+  "transactions": [
+    {
+      "id": "tx_1782836585620_pcq4",
+      "amount": 1000,
+      "category": "bazaar_sobji",
+      "description": "chal",
+      "date": "2026-06-30",
+      "type": "expense"
+    },
+    {
+      "id": "t1",
+      "amount": 35000,
+      "category": "salary",
+      "description": "June Salary / জুনের বেতন",
+      "date": "2026-06-01",
+      "type": "income"
+    },
+    {
+      "id": "t2",
+      "amount": 12000,
+      "category": "rent",
+      "description": "Apartment rent / ফ্ল্যাট ভাড়া",
+      "date": "2026-06-03",
+      "type": "expense"
+    },
+    {
+      "id": "t3",
+      "amount": 4500,
+      "category": "food",
+      "description": "Monthly grocery shopping / মাসের বাজার",
+      "date": "2026-06-05",
+      "type": "expense"
+    },
+    {
+      "id": "t4",
+      "amount": 8000,
+      "category": "business",
+      "description": "Freelance payment / ফ্রিল্যান্সিং পেমেন্ট",
+      "date": "2026-06-12",
+      "type": "income"
+    },
+    {
+      "id": "t5",
+      "amount": 2300,
+      "category": "utilities",
+      "description": "Electricity & Gas bill / বিদ্যুৎ ও গ্যাস বিল",
+      "date": "2026-06-15",
+      "type": "expense"
+    },
+    {
+      "id": "t6",
+      "amount": 3500,
+      "category": "shopping",
+      "description": "Eid clothes shopping / ঈদের কেনাকাটা",
+      "date": "2026-06-18",
+      "type": "expense"
+    },
+    {
+      "id": "t7",
+      "amount": 1500,
+      "category": "medical",
+      "description": "Prescription medicines / ডাক্তার ও ওষুধ",
+      "date": "2026-06-20",
+      "type": "expense"
+    },
+    {
+      "id": "t8",
+      "amount": 1200,
+      "category": "transport",
+      "description": "Uber/CNG fare / যাতায়াত খরচ",
+      "date": "2026-06-24",
+      "type": "expense"
+    },
+    {
+      "id": "t9",
+      "amount": 800,
+      "category": "entertainment",
+      "description": "Dinner with friends / বন্ধুদের সাথে ডিনার",
+      "date": "2026-06-26",
+      "type": "expense"
+    }
+  ],
+  "overallBudgetLimit": 25000,
+  "categoryBudgets": [
+    {
+      "category": "food",
+      "limit": 6000
+    },
+    {
+      "category": "transport",
+      "limit": 2000
+    },
+    {
+      "category": "rent",
+      "limit": 15000
+    },
+    {
+      "category": "shopping",
+      "limit": 4000
+    }
+  ],
+  "persons": [
+    {
+      "id": "person_1782836621712",
+      "name": "Asad",
+      "entries": [
+        {
+          "id": "entry_1782836637714",
+          "amount": 6000,
+          "type": "took",
+          "date": "2026-06-30",
+          "description": ""
+        }
+      ]
+    }
+  ]
+}
