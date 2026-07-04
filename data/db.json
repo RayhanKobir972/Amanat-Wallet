@@ -1,6 +1,14 @@
 {
   "transactions": [
     {
+      "id": "tx_1783136492768_a0q6",
+      "amount": 100,
+      "category": "food",
+      "description": "",
+      "date": "2026-07-04",
+      "type": "expense"
+    },
+    {
       "id": "tx_1782836585620_pcq4",
       "amount": 1000,
       "category": "bazaar_sobji",
